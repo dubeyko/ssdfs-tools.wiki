@@ -5,11 +5,11 @@
 
 ### **Options**:
 **Service options**:
-* `[-d|--debug]		  show debug output.`
-* `[-h|--help]		  display help message and exit.`
-* `[-f|--force]		  force overwrite of existing filesystem.`
-* `[-q|--quiet]		  quiet execution (useful for scripts).`
-* `[-V|--version]		  print version and exit.`
+* `[-d|--debug]     show debug output.`
+* `[-h|--help]      display help message and exit.`
+* `[-f|--force]     force overwrite of existing filesystem.`
+* `[-q|--quiet]     quiet execution (useful for scripts).`
+* `[-V|--version]   print version and exit.`
 
 `[-B|--blkbmap has_copy,compression=(none|zlib|lzo)]	  block bitmap options.`
 `[-C|--compression (none|zlib|lzo)]	  compression type support.`
