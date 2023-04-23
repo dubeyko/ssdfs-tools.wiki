@@ -34,7 +34,15 @@
 2. `compression=(none|zlib|lzo)  compression type.`
 
 **Mapping table options**:
-* `[-M|--maptbl has_copy,stripes_per_fragment=value,fragments_per_peb=value,log_pages=value,migration_threshold=value,reserved_pebs_per_fragment=percentage,compression=(none|zlib|lzo)]	  PEB mapping table options.`
+* `[-M|--maptbl <suboptions>]  PEB mapping table options.`
+* Suboptions:
+1. `has_copy                               mapping table has copy.`
+2. `stripes_per_fragment=value             number of stripes per fragment`
+3. `fragments_per_peb=value                number of fragments per erase block`
+4. `log_pages=value                        number of logical blocks per full log`
+5. `migration_threshold=value              migration threshold`
+6. `reserved_pebs_per_fragment=percentage  reserved erase blocks per fragment`
+2. `compression=(none|zlib|lzo)            compression type.`
 
 **Segment bitmap options**:
 * `[-S|--segbmap has_copy,segs_per_chain=value,fragments_per_peb=value,log_pages=value,migration_threshold=value,compression=(none|zlib|lzo)]	  segment bitmap options.`
