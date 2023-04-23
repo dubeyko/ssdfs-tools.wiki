@@ -45,7 +45,14 @@
 2. `compression=(none|zlib|lzo)            compression type.`
 
 **Segment bitmap options**:
-* `[-S|--segbmap has_copy,segs_per_chain=value,fragments_per_peb=value,log_pages=value,migration_threshold=value,compression=(none|zlib|lzo)]	  segment bitmap options.`
+* `[-S|--segbmap <suboptions>]  segment bitmap options.`
+* Suboptions:
+1. `has_copy                               segment bitmap has copy.`
+2. `segs_per_chain=value                   number of segments per chain`
+3. `fragments_per_peb=value                number of fragments per erase block`
+4. `log_pages=value                        number of logical blocks per full log`
+5. `migration_threshold=value              migration threshold`
+6. `compression=(none|zlib|lzo)            compression type.`
 
 **B-tree options**:
 * `[-T|--btree node_size=value,min_index_area_size=value,leaf_node_log_pages=value,hybrid_node_log_pages=value,index_node_log_pages=value]	  btrees' options.`
