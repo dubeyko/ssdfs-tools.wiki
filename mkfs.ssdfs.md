@@ -23,6 +23,7 @@
 
 **Block bitmap options**:
 * `[-B|--blkbmap has_copy,compression=(none|zlib|lzo)]	  block bitmap options.`
+> fggfgdfggfgff
 
 **Offset translation table options**:
 * `[-O|--offsets_table has_copy,compression=(none|zlib|lzo)]	  offsets table options.`
