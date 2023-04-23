@@ -22,8 +22,9 @@
 * `[-L|--label]                set a volume label.`
 
 **Block bitmap options**:
-* `[-B|--blkbmap has_copy,compression=(none|zlib|lzo)]	  block bitmap options.`
-> fggfgdfggfgff
+* `[-B|--blkbmap <suboptions>] block bitmap options.`
+1. has_copy                    block bitmap has copy.
+2. compression=(none|zlib|lzo) compression type.
 
 **Offset translation table options**:
 * `[-O|--offsets_table has_copy,compression=(none|zlib|lzo)]	  offsets table options.`
