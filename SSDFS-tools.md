@@ -3,7 +3,7 @@
 **SSDFS tools include**:
 * [**mkfs.ssdfs**](https://github.com/dubeyko/ssdfs-tools/wiki/mkfs.ssdfs) - file system volume creation tool
 * [**dump.ssdfs**](https://github.com/dubeyko/ssdfs-tools/wiki/dump.ssdfs) - erase block content dumping tool
-* **tune.ssdfs** - tuning file system parameters tool
+* [**tune.ssdfs**](https://github.com/dubeyko/ssdfs-tools/wiki/tune.ssdfs) - tuning file system parameters tool
 * **recoverfs.ssdfs** - extracting data from unrecoverable volume tool
 * **fsck.ssdfs** - recovering corrupted volume tool
 * **resize.ssdfs** - resizing file system volume tool
