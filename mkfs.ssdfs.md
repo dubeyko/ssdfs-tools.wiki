@@ -28,7 +28,7 @@
 2. `compression=(none|zlib|lzo)  compression type.`
 
 **Offset translation table options**:
-* `[-O|--offsets_table <suboptions>]	  offsets table options.`
+* `[-O|--offsets_table <suboptions>]  offsets table options.`
 * Suboptions:
 1. `has_copy                     offset translation table has copy.`
 2. `compression=(none|zlib|lzo)  compression type.`
