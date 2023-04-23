@@ -13,13 +13,14 @@
 * `[-V|--version]              print version and exit.`
 
 **Volume global options**:
-* `[-p|--pagesize size]        page size of target device (4KB|8KB|16KB|32KB).`
-* `[-e|--erasesize size]       erase size of target device (128KB|256KB|512KB|2MB|8MB|...).`
-* `[-s|--segsize size]         segment size of target device (128KB|256KB|512KB|2MB|8MB|16MB|32MB|64MB|...).`
-* `[-D|--nand-dies count]      NAND dies count.`
-* `[-i|--inode_size size]      inode size in bytes (265B|512B|1KB|2KB|4KB).`
-* `[-m|--migration-threshold]  max amount of migration PEBs for segment.`
-* `[-L|--label]                set a volume label.`
+* `[-p|--pagesize size]                page size of target device.`
+* `[-e|--erasesize size]               erase size of target device.`
+* `[-s|--segsize size]                 segment size of target device.`
+* `[-D|--nand-dies count]              NAND dies count.`
+* `[-i|--inode_size size]              inode size in bytes.`
+* `[-m|--migration-threshold]          max amount of migration erase blocks for segment.`
+* `[-C|--compression (none|zlib|lzo)]  compression type support.`
+* `[-L|--label]                        set a volume label.`
 
 **Block bitmap options**:
 * `[-B|--blkbmap <suboptions>]  block bitmap options.`
@@ -48,10 +49,10 @@
 * `[-S|--segbmap <suboptions>]  segment bitmap options.`
 * Suboptions:
 1. `has_copy                               segment bitmap has copy.`
-2. `segs_per_chain=value                   number of segments per chain`
-3. `fragments_per_peb=value                number of fragments per erase block`
-4. `log_pages=value                        number of logical blocks per full log`
-5. `migration_threshold=value              migration threshold`
+2. `segs_per_chain=value                   number of segments per chain.`
+3. `fragments_per_peb=value                number of fragments per erase block.`
+4. `log_pages=value                        number of logical blocks per full log.`
+5. `migration_threshold=value              max amount of migration erase blocks for segment.`
 6. `compression=(none|zlib|lzo)            compression type.`
 
 **B-tree options**:
@@ -64,9 +65,8 @@
 5. `index_node_log_pages=value             number of logical blocks per full log of index node.`
 
 **User data options**:
-* `[-C|--compression (none|zlib|lzo)]	  compression type support.`
-* `[-U|--user_data_segment log_pages=value,migration_threshold=value,compression=(none|zlib|lzo)]	  user data segment options.`
+* `[-U|--user_data_segment <suboptions>]  user data segment options.`
 * Suboptions:
 1. `log_pages=value                        number of logical blocks per full log.`
-2. `migration_threshold=value              migration threshold`
+2. `migration_threshold=value              max amount of migration erase blocks for segment.`
 3. `compression=(none|zlib|lzo)            compression type.`
