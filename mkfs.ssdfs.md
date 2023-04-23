@@ -21,24 +21,21 @@
 * `[-m|--migration-threshold]  max amount of migration PEBs for segment.`
 * `[-L|--label]                set a volume label.`
 
+**Block bitmap options**:
+* `[-B|--blkbmap has_copy,compression=(none|zlib|lzo)]	  block bitmap options.`
 
+**Offset translation table options**:
+* `[-O|--offsets_table has_copy,compression=(none|zlib|lzo)]	  offsets table options.`
 
-`[-B|--blkbmap has_copy,compression=(none|zlib|lzo)]	  block bitmap options.`
-`[-C|--compression (none|zlib|lzo)]	  compression type support.`
+**Mapping table options**:
+* `[-M|--maptbl has_copy,stripes_per_fragment=value,fragments_per_peb=value,log_pages=value,migration_threshold=value,reserved_pebs_per_fragment=percentage,compression=(none|zlib|lzo)]	  PEB mapping table options.`
 
+**Segment bitmap options**:
+* `[-S|--segbmap has_copy,segs_per_chain=value,fragments_per_peb=value,log_pages=value,migration_threshold=value,compression=(none|zlib|lzo)]	  segment bitmap options.`
 
+**B-tree options**:
+* `[-T|--btree node_size=value,min_index_area_size=value,leaf_node_log_pages=value,hybrid_node_log_pages=value,index_node_log_pages=value]	  btrees' options.`
 
-
-
-
-
-
-`[-M|--maptbl has_copy,stripes_per_fragment=value,fragments_per_peb=value,log_pages=value,migration_threshold=value,reserved_pebs_per_fragment=percentage,compression=(none|zlib|lzo)]	  PEB mapping table options.`
-
-`[-O|--offsets_table has_copy,compression=(none|zlib|lzo)]	  offsets table options.`
-
-
-`[-S|--segbmap has_copy,segs_per_chain=value,fragments_per_peb=value,log_pages=value,migration_threshold=value,compression=(none|zlib|lzo)]	  segment bitmap options.`
-
-`[-T|--btree node_size=value,min_index_area_size=value,leaf_node_log_pages=value,hybrid_node_log_pages=value,index_node_log_pages=value]	  btrees' options.`
-`[-U|--user_data_segment log_pages=value,migration_threshold=value,compression=(none|zlib|lzo)]	  user data segment options.`
+**User data options**:
+* `[-C|--compression (none|zlib|lzo)]	  compression type support.`
+* `[-U|--user_data_segment log_pages=value,migration_threshold=value,compression=(none|zlib|lzo)]	  user data segment options.`
