@@ -1,4 +1,4 @@
-SSDFS is flash-friendly and ZNS SSD natively compatible open-source kernel-space file system with zero GC overhead.
+**SSDFS** is flash-friendly and **ZNS SSD** natively compatible open-source kernel-space file system with **zero GC overhead**.
 
 SSDFS tools include:
 * mkfs.ssdfs - file system volume creation tool
