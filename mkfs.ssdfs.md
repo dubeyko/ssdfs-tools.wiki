@@ -55,7 +55,13 @@
 6. `compression=(none|zlib|lzo)            compression type.`
 
 **B-tree options**:
-* `[-T|--btree node_size=value,min_index_area_size=value,leaf_node_log_pages=value,hybrid_node_log_pages=value,index_node_log_pages=value]	  btrees' options.`
+* `[-T|--btree <suboptions>]  btrees' options.`
+* Suboptions:
+1. `node_size=value                        node size in bytes.`
+2. `min_index_area_size=value              minimal size of index area in bytes`
+3. `leaf_node_log_pages=value              number of logical blocks per full log of leaf node`
+4. `hybrid_node_log_pages=value            number of logical blocks per full log of hybrid node`
+5. `index_node_log_pages=value             number of logical blocks per full log of index node`
 
 **User data options**:
 * `[-C|--compression (none|zlib|lzo)]	  compression type support.`
