@@ -7,5 +7,5 @@
 * [**recoverfs.ssdfs**](https://github.com/dubeyko/ssdfs-tools/wiki/recoverfs.ssdfs) - extracting data from unrecoverable volume tool
 * [**fsck.ssdfs**](https://github.com/dubeyko/ssdfs-tools/wiki/fsck.ssdfs) - recovering corrupted volume tool
 * [**resize.ssdfs**](https://github.com/dubeyko/ssdfs-tools/wiki/resize.ssdfs) - resizing file system volume tool
-* **snapshotfs.ssdfs** - snapshoting file system volume's state tool
+* [**snapshotfs.ssdfs**](https://github.com/dubeyko/ssdfs-tools/wiki/snapshotfs.ssdfs) - snapshoting file system volume's state tool
 * **test.ssdfs** - unit-testing file system driver tool
