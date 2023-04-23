@@ -28,7 +28,10 @@
 2. `compression=(none|zlib|lzo)  compression type.`
 
 **Offset translation table options**:
-* `[-O|--offsets_table has_copy,compression=(none|zlib|lzo)]	  offsets table options.`
+* `[-O|--offsets_table <suboptions>]	  offsets table options.`
+* Suboptions:
+1. `has_copy                     offset translation table has copy.`
+2. `compression=(none|zlib|lzo)  compression type.`
 
 **Mapping table options**:
 * `[-M|--maptbl has_copy,stripes_per_fragment=value,fragments_per_peb=value,log_pages=value,migration_threshold=value,reserved_pebs_per_fragment=percentage,compression=(none|zlib|lzo)]	  PEB mapping table options.`
