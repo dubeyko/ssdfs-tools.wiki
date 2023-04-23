@@ -6,3 +6,4 @@
 6. [fsck.ssdfs](https://github.com/dubeyko/ssdfs-tools/wiki/fsck.ssdfs)
 7. [resize.ssdfs](https://github.com/dubeyko/ssdfs-tools/wiki/resize.ssdfs)
 8. [snapshotfs.ssdfs](https://github.com/dubeyko/ssdfs-tools/wiki/snapshotfs.ssdfs)
+9. [test.ssdfs](https://github.com/dubeyko/ssdfs-tools/wiki/test.ssdfs)
