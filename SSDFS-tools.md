@@ -1,6 +1,6 @@
 **SSDFS** is flash-friendly and **ZNS SSD** natively compatible open-source kernel-space file system with **zero GC overhead**.
 
-SSDFS tools include:
+**SSDFS tools include**:
 * mkfs.ssdfs - file system volume creation tool
 * dump.ssdfs - erase block content dumping tool
 * tune.ssdfs - tuning file system parameters tool
