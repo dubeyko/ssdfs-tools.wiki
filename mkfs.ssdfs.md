@@ -83,4 +83,4 @@ By default mkfs.ssdfs initiates discard/erase operations for all erase blocks on
 ### **[-q|--quiet]**:
 The --quiet option disables any output from the application. It is useful for script execution case.
 ### **[-p|--pagesize size]**:
-The --pagesize option defines the logical block or NAND page size for creating partition. The mkfs.ssdfs supports 4K, 8K, 16K, 32K sizes (64K, 128K support under implementation).
+The --pagesize option defines the logical block or NAND page size for creating partition. The mkfs.ssdfs supports 4K, 8K, 16K, 32K sizes (64K, 128K support under implementation). The default logical block size is 4K. However, big erase block size could require bigger default logical block size (for example, 2GB zone or erase block size requires 32K logical block size).
