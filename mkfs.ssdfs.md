@@ -5,7 +5,7 @@
 
 ### **Options**:
 **Service options**:
-* `[[-d |--debug]](https://github.com/dubeyko/ssdfs-tools/wiki/mkfs.ssdfs#-d--debug)                show debug output.`
+* `[-d |--debug]               show debug output.`
 * `[-h|--help]                 display help message and exit.`
 * `[-f|--force]                force overwrite of existing filesystem.`
 * `[-K|--not-erase-device]     do not erase device by mkfs.`
