@@ -70,3 +70,5 @@
 1. `log_pages=value                        number of logical blocks per full log.`
 2. `migration_threshold=value              max amount of migration erase blocks for segment.`
 3. `compression=(none|zlib|lzo)            compression type.`
+
+## **Detailed description**:
