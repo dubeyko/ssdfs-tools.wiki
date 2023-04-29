@@ -72,3 +72,4 @@
 3. `compression=(none|zlib|lzo)            compression type.`
 
 ## **Detailed description**:
+### [-d|--debug]                show debug output.
