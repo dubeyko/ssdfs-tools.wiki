@@ -81,4 +81,6 @@ Potentially, formatting partition would already contains an existing file system
 ### **[-K|--not-erase-device]**:
 By default mkfs.ssdfs initiates discard/erase operations for all erase blocks on partition. It is fast operation for ZNS SSD or conventional SSD with TRIM support. Otherwise, if SSD doesn't support TRIM operation, then mkfs.ssdfs simply initiates write operations that prepares a partition for correct file system operations. As a result, this operation would be significantly long for big volumes. The --not-erase-device option informs application that needs to prepare/erase only erase blocks that store created metadata. The rest space of partition will be used as it is without initial erase operation. Technically speaking, it could be OK for a brand new device. But if the partition was already formatted and be used by some file system, then, potentially, SSDFS driver can be confused and refuses to mount the newly created partition or fails to execute the file system operation. **It is recommended to use the --not-erase-device option with the caution.**
 ### **[-q|--quiet]**:
-The --quiet option disables any output from the application. It is useful for script execution case. 
+The --quiet option disables any output from the application. It is useful for script execution case.
+### **[-p|--pagesize size]**:
+The --pagesize option defines the logical block or NAND page size for creating partition. The mkfs.ssdfs supports 4K, 8K, 16K, 32K sizes (64K, 128K support under implementation).
