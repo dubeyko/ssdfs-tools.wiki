@@ -77,4 +77,5 @@ The --debug option enables the debug output of the application. Debug output is 
 ### **[-h|--help]**:
 The --help option gives brief information of correct usage of application's options.
 ### **[-f|--force]**:
-Potentially, formatting partition would already contains existing file system. The --force option informs the application about intentional reformatting of the partition.
+Potentially, formatting partition would already contains an existing file system. The --force option informs the application about intentional reformatting of the partition.
+### **[-K|--not-erase-device]**:
