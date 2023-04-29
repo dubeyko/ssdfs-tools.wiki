@@ -72,4 +72,5 @@
 3. `compression=(none|zlib|lzo)            compression type.`
 
 ## **Detailed description**:
-### [-d|--debug]                show debug output.
+### [-d|--debug]
+The --debug option enables the debug output of the application. Debug output is the precious source of information about internal logic of application. And it can be used for analyzing the wrong behavior of application and bug fixing. Please, share the debug output with developer(s) if you would like to report the issue or wrong behavior.
