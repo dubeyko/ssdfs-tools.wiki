@@ -9,7 +9,7 @@
 * [[-h|--help]](https://github.com/dubeyko/ssdfs-tools/wiki/mkfs.ssdfs#-h--help) - display help message and exit.
 * [[-f|--force]](https://github.com/dubeyko/ssdfs-tools/wiki/mkfs.ssdfs#-f--force) - force overwrite of existing filesystem.
 * [[-K|--not-erase-device]](https://github.com/dubeyko/ssdfs-tools/wiki/mkfs.ssdfs#-k--not-erase-device) - do not erase device by mkfs.
-* `[-q|--quiet]                quiet execution (useful for scripts).`
+* [[-q|--quiet]](https://github.com/dubeyko/ssdfs-tools/wiki/mkfs.ssdfs#-q--quiet)[-q|--quiet]                quiet execution (useful for scripts).
 * `[-V|--version]              print version and exit.`
 
 **Volume global options**:
