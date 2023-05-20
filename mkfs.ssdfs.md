@@ -13,7 +13,7 @@
 * [-V|--version] - print version and exit.
 
 **Volume global options**:
-* `[-p|--pagesize size]                page size of target device.`
+* [[-p|--pagesize size]](https://github.com/dubeyko/ssdfs-tools/wiki/mkfs.ssdfs#-p--pagesize-size) - page size of target device.
 * `[-e|--erasesize size]               erase size of target device.`
 * `[-s|--segsize size]                 segment size of target device.`
 * `[-D|--nand-dies count]              NAND dies count.`
