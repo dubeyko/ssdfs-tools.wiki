@@ -10,7 +10,7 @@
 * [[-f|--force]](https://github.com/dubeyko/ssdfs-tools/wiki/mkfs.ssdfs#-f--force) - force overwrite of existing filesystem.
 * [[-K|--not-erase-device]](https://github.com/dubeyko/ssdfs-tools/wiki/mkfs.ssdfs#-k--not-erase-device) - do not erase device by mkfs.
 * [[-q|--quiet]](https://github.com/dubeyko/ssdfs-tools/wiki/mkfs.ssdfs#-q--quiet) - quiet execution (useful for scripts).
-* `[-V|--version]              print version and exit.`
+* [-V|--version] - print version and exit.
 
 **Volume global options**:
 * `[-p|--pagesize size]                page size of target device.`
