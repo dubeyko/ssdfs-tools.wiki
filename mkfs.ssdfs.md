@@ -14,7 +14,7 @@
 
 **Volume global options**:
 * [[-p|--pagesize size]](https://github.com/dubeyko/ssdfs-tools/wiki/mkfs.ssdfs#-p--pagesize-size) - page size of target device.
-* `[-e|--erasesize size]               erase size of target device.`
+* [[-e|--erasesize size]](https://github.com/dubeyko/ssdfs-tools/wiki/mkfs.ssdfs#-e--erasesize-size) - erase size of target device.
 * `[-s|--segsize size]                 segment size of target device.`
 * `[-D|--nand-dies count]              NAND dies count.`
 * `[-i|--inode_size size]              inode size in bytes.`
