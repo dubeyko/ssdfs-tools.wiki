@@ -17,7 +17,7 @@
 * [[-e|--erasesize size]](https://github.com/dubeyko/ssdfs-tools/wiki/mkfs.ssdfs#-e--erasesize-size) - erase size of target device.
 * [[-s|--segsize size]](https://github.com/dubeyko/ssdfs-tools/wiki/mkfs.ssdfs#-s--segsize-size) - segment size of target device.
 * [[-D|--nand-dies count]](https://github.com/dubeyko/ssdfs-tools/wiki/mkfs.ssdfs#-d--nand-dies-count) - NAND dies count.
-* `[-i|--inode_size size]              inode size in bytes.`
+* [[-i|--inode_size size]](https://github.com/dubeyko/ssdfs-tools/wiki/mkfs.ssdfs#-i--inode_size-size) - inode size in bytes.
 * `[-m|--migration-threshold]          max amount of migration erase blocks for segment.`
 * `[-C|--compression (none|zlib|lzo)]  compression type support.`
 * `[-L|--label]                        set a volume label.`
