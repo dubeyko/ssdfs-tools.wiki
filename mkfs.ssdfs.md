@@ -20,7 +20,7 @@
 * [[-i|--inode_size size]](https://github.com/dubeyko/ssdfs-tools/wiki/mkfs.ssdfs#-i--inode_size-size) - inode size in bytes.
 * [[-m|--migration-threshold]](https://github.com/dubeyko/ssdfs-tools/wiki/mkfs.ssdfs#-m--migration-threshold) - max amount of migrating erase blocks per segment.
 * [[-C|--compression (none|zlib|lzo)]](https://github.com/dubeyko/ssdfs-tools/wiki/mkfs.ssdfs#-c--compression-nonezliblzo) - compression type support.
-* `[-L|--label]                        set a volume label.`
+* [[-L|--label]](https://github.com/dubeyko/ssdfs-tools/wiki/mkfs.ssdfs#-l--label) - set a volume label.
 
 **Block bitmap options**:
 * `[-B|--blkbmap <suboptions>]  block bitmap options.`
