@@ -25,8 +25,8 @@
 **Block bitmap options**:
 * `[-B|--blkbmap <suboptions>]  block bitmap options.`
 * Suboptions:
-1. `has_copy                     block bitmap has copy.`
-2. `compression=(none|zlib|lzo)  compression type.`
+1. [has_copy](https://github.com/dubeyko/ssdfs-tools/wiki/mkfs.ssdfs#-b--blkbmap-has_copy) - block bitmap has copy.
+2. [compression=(none|zlib|lzo)](https://github.com/dubeyko/ssdfs-tools/wiki/mkfs.ssdfs#-b--blkbmap-compressionnonezliblzo) - compression type.
 
 **Offset translation table options**:
 * `[-O|--offsets_table <suboptions>]  offsets table options.`
