@@ -100,3 +100,5 @@ The --compression option defines which compression algorithm (zlib, lzo, or none
 The --label option define and set up the volume label.
 ### **[-B|--blkbmap has_copy]**:
 By default, SSDFS file system driver saves only one copy of erase block's block bitmap in every log. The first copy of block bitmap is stored directly after segment header (that starts every log). The --blkbmap has_copy suboption requests to store the second copy (or replica) of block bitmap with the goal to increase the reliability of the block bitmap metadata structure. The second copy of block bitmap can be stored after the log's footer. However, full log can contain multiple partial logs. The partial log has only header and has no footer. Also, second copy of block bitmap increases the metadata payload. Technically speaking, SSDFS file system driver considers this option as hint and it could not store the second copy of block bitmap in every log.
+### **[-B|--blkbmap compression=(none|zlib|lzo)]**:
+The --compression option defines which compression algorithm (zlib, lzo, or none compression) should be used to store the block bitmap.
