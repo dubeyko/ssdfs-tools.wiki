@@ -31,8 +31,8 @@
 **Offset translation table options**:
 * `[-O|--offsets_table <suboptions>]  offsets table options.`
 * Suboptions:
-1. `has_copy                     offset translation table has copy.`
-2. `compression=(none|zlib|lzo)  compression type.`
+1. [has_copy](https://github.com/dubeyko/ssdfs-tools/wiki/mkfs.ssdfs#-o--offsets_table-has_copy) - offset translation table has copy.
+2. [compression=(none|zlib|lzo)](https://github.com/dubeyko/ssdfs-tools/wiki/mkfs.ssdfs#-o--offsets_table-compressionnonezliblzo) - compression type.
 
 **Mapping table options**:
 * `[-M|--maptbl <suboptions>]  PEB mapping table options.`
