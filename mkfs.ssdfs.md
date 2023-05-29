@@ -37,12 +37,12 @@
 **Mapping table options**:
 * `[-M|--maptbl <suboptions>]  PEB mapping table options.`
 * Suboptions:
-1. `has_copy                               mapping table has copy.`
-2. `stripes_per_fragment=value             number of stripes per fragment`
-3. `fragments_per_peb=value                number of fragments per erase block`
-4. `log_pages=value                        number of logical blocks per full log`
-5. `migration_threshold=value              migration threshold`
-6. `reserved_pebs_per_fragment=percentage  reserved erase blocks per fragment`
+1. [[-M|--maptbl has_copy]](https://github.com/dubeyko/ssdfs-tools/wiki/mkfs.ssdfs#-m--maptbl-has_copy) - mapping table has copy.
+2. [ [-M|--maptbl stripes_per_fragment=value]](https://github.com/dubeyko/ssdfs-tools/wiki/mkfs.ssdfs#-m--maptbl-stripes_per_fragmentvalue) - number of stripes per fragment.
+3. `fragments_per_peb=value                number of fragments per erase block.`
+4. `log_pages=value                        number of logical blocks per full log.`
+5. `migration_threshold=value              migration threshold.`
+6. `reserved_pebs_per_fragment=percentage  reserved erase blocks per fragment.`
 2. `compression=(none|zlib|lzo)            compression type.`
 
 **Segment bitmap options**:
