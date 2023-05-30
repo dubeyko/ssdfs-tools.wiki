@@ -39,7 +39,7 @@
 * Suboptions:
 1. [[-M|--maptbl has_copy]](https://github.com/dubeyko/ssdfs-tools/wiki/mkfs.ssdfs#-m--maptbl-has_copy) - mapping table has copy.
 2. [ [-M|--maptbl stripes_per_fragment=value]](https://github.com/dubeyko/ssdfs-tools/wiki/mkfs.ssdfs#-m--maptbl-stripes_per_fragmentvalue) - number of stripes per fragment.
-3. `fragments_per_peb=value                number of fragments per erase block.`
+3. [ [-M|--maptbl fragments_per_peb=value]](https://github.com/dubeyko/ssdfs-tools/wiki/mkfs.ssdfs#-m--maptbl-fragments_per_pebvalue) - number of fragments per erase block.
 4. `log_pages=value                        number of logical blocks per full log.`
 5. `migration_threshold=value              migration threshold.`
 6. `reserved_pebs_per_fragment=percentage  reserved erase blocks per fragment.`
