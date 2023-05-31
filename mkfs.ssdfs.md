@@ -37,9 +37,9 @@
 **Mapping table options**:
 * `[-M|--maptbl <suboptions>]  PEB mapping table options.`
 * Suboptions:
-1. [[-M|--maptbl has_copy]](https://github.com/dubeyko/ssdfs-tools/wiki/mkfs.ssdfs#-m--maptbl-has_copy) - mapping table has copy.
-2. [ [-M|--maptbl stripes_per_fragment=value]](https://github.com/dubeyko/ssdfs-tools/wiki/mkfs.ssdfs#-m--maptbl-stripes_per_fragmentvalue) - number of stripes per fragment.
-3. [ [-M|--maptbl fragments_per_peb=value]](https://github.com/dubeyko/ssdfs-tools/wiki/mkfs.ssdfs#-m--maptbl-fragments_per_pebvalue) - number of fragments per erase block.
+1. [has_copy](https://github.com/dubeyko/ssdfs-tools/wiki/mkfs.ssdfs#-m--maptbl-has_copy) - mapping table has copy.
+2. [ stripes_per_fragment=value](https://github.com/dubeyko/ssdfs-tools/wiki/mkfs.ssdfs#-m--maptbl-stripes_per_fragmentvalue) - number of stripes per fragment.
+3. [ fragments_per_peb=value](https://github.com/dubeyko/ssdfs-tools/wiki/mkfs.ssdfs#-m--maptbl-fragments_per_pebvalue) - number of fragments per erase block.
 4. `log_pages=value                        number of logical blocks per full log.`
 5. `migration_threshold=value              migration threshold.`
 6. `reserved_pebs_per_fragment=percentage  reserved erase blocks per fragment.`
@@ -112,3 +112,5 @@ By default, mkfs tool creates only one copy of mapping table. This option reques
 The whole mapping table is split on fragments and every fragment is located into dedicated erase block (or zone). Additionally, erase block's fragment can be split on stripes. The stripes_per_fragment sub-option defines the number of stripes in fragment. Potentially, requested number of stripes could be not feasible for particular volume size and/or erase block size. As a result, mkfs tool can correct requested number of stripes to a better value. The stripes concept implements multiple goals: (1) increase the reliability of operations with mapping table, (2) guarantee parallel operations with different stripes of the same fragment, (3) guarantee independent recovering operations with different stripes of the same fragment without affection of access/modification operations with particular fragment. Generally speaking, if a particular stripe of fragment is corrupted, then access/modification operations with other stripes will be available during recovery operation of the corrupted stripe of fragment.
 ### **[-M|--maptbl fragments_per_peb=value]**:
 The whole mapping table is split on fragments and every fragment can be stored into dedicated erase block or zone. However, it is possible to store multiple fragments into one erase block (or zone). The fragments_per_peb sub-option gives the opportunity to define how many fragments should be stored into one erase block. The requested number can be corrected by mkfs tool during a volume creation.
+### **[-M|--maptbl log_pages=value]**:
+SSDFS is a Log-Structured File system (LFS) and it means that metadata and user data is stored in the form of logs. Every erase block (or zone) contains a sequence of logs. Log can be full or partial one. The full log has fixed size and all full logs are the same size for a particular erase block. However, a workload could require of flushing user data (or metadata) frequently without opportunity to prepare the full log. Partial log is variable in size and it is stored as a part of full log in such case. Generally speaking, full log can be represented as a sequence of partial logs. The log_pages sub-option defines the size of full log (number of logical blocks) for the case of mapping table's erase block.
