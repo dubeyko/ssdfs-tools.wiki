@@ -41,7 +41,7 @@
 2. [stripes_per_fragment=value](https://github.com/dubeyko/ssdfs-tools/wiki/mkfs.ssdfs#-m--maptbl-stripes_per_fragmentvalue) - number of stripes per fragment.
 3. [fragments_per_peb=value](https://github.com/dubeyko/ssdfs-tools/wiki/mkfs.ssdfs#-m--maptbl-fragments_per_pebvalue) - number of fragments per erase block.
 4. [log_pages=value](https://github.com/dubeyko/ssdfs-tools/wiki/mkfs.ssdfs#-m--maptbl-log_pagesvalue) - number of logical blocks per full log.
-5. [migration_threshold=value](https://github.com/dubeyko/ssdfs-tools/wiki/mkfs.ssdfs#-m--maptbl-migration_thresholdvalue) - migration threshold.
+5. [migration_threshold=value](https://github.com/dubeyko/ssdfs-tools/wiki/mkfs.ssdfs#-m--maptbl-migration_thresholdvalue) - max amount of migrating erase blocks per segment.
 6. `reserved_pebs_per_fragment=percentage  reserved erase blocks per fragment.`
 2. `compression=(none|zlib|lzo)            compression type.`
 
