@@ -58,11 +58,11 @@
 **B-tree options**:
 * `[-T|--btree <suboptions>]  btree's options.`
 * Suboptions:
-1. `node_size=value                        node size in bytes.`
-2. `min_index_area_size=value              minimal size of index area in bytes`
-3. `leaf_node_log_pages=value              number of logical blocks per full log of leaf node.`
-4. `hybrid_node_log_pages=value            number of logical blocks per full log of hybrid node.`
-5. `index_node_log_pages=value             number of logical blocks per full log of index node.`
+1. [node_size=value](https://github.com/dubeyko/ssdfs-tools/wiki/mkfs.ssdfs#-t--btree-node_sizevalue) - node size in bytes.
+2. [min_index_area_size=value](https://github.com/dubeyko/ssdfs-tools/wiki/mkfs.ssdfs#-t--btree-min_index_area_sizevalue) - minimal size of index area in bytes
+3. [leaf_node_log_pages=value](https://github.com/dubeyko/ssdfs-tools/wiki/mkfs.ssdfs#-t--btree-leaf_node_log_pagesvalue) - number of logical blocks per full log of leaf node.
+4. [hybrid_node_log_pages=value](https://github.com/dubeyko/ssdfs-tools/wiki/mkfs.ssdfs#-t--btree-hybrid_node_log_pagesvalue) - number of logical blocks per full log of hybrid node.
+5. [index_node_log_pages=value](https://github.com/dubeyko/ssdfs-tools/wiki/mkfs.ssdfs#-t--btree-index_node_log_pagesvalue) - number of logical blocks per full log of index node.
 
 **User data options**:
 * `[-U|--user_data_segment <suboptions>]  user data segment options.`
