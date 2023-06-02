@@ -67,9 +67,9 @@
 **User data options**:
 * `[-U|--user_data_segment <suboptions>]  user data segment options.`
 * Suboptions:
-1. `log_pages=value                        number of logical blocks per full log.`
-2. `migration_threshold=value              max amount of migration erase blocks for segment.`
-3. `compression=(none|zlib|lzo)            compression type.`
+1. [log_pages=value](https://github.com/dubeyko/ssdfs-tools/wiki/mkfs.ssdfs#-u--user_data_segment-log_pagesvalue) - number of logical blocks per full log.
+2. [migration_threshold=value](https://github.com/dubeyko/ssdfs-tools/wiki/mkfs.ssdfs#-u--user_data_segment-migration_thresholdvalue) - max amount of migration erase blocks for segment.
+3. [compression=(none|zlib|lzo)](https://github.com/dubeyko/ssdfs-tools/wiki/mkfs.ssdfs#-u--user_data_segment-compressionnonezliblzo) - compression type.
 
 ## **Detailed description**:
 ### [-d|--debug]
