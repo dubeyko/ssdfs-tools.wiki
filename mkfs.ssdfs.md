@@ -148,3 +148,4 @@ SSDFS is a Log-Structured File system (LFS) and it means that metadata and user 
 The --migration-threshold option defines the maximal number of erase blocks in user data's segment migrating simultaneously. Please, see more detailed explanation of the [--migration-threshold](https://github.com/dubeyko/ssdfs-tools/wiki/mkfs.ssdfs#-m--migration-threshold) global option.
 ### **[-U|--user_data_segment compression=(none|zlib|lzo)]**:
 The --compression option defines which compression algorithm (zlib, lzo, or none compression) should be used to store the user data.
+### **Examples**:
