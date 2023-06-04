@@ -122,6 +122,8 @@ Usually, every erase block passes through several states during the lifetime (cl
 The --compression option defines which compression algorithm (zlib, lzo, or none compression) should be used to store the mapping table.
 ### **[-S|--segbmap has_copy]**:
 By default, mkfs tool creates only one copy of segment bitmap. This option requests to create the backup copy of segment bitmap. If backup copy of segment bitmap has been created, then SSDFS file system driver stores the updated metadata state in main and backup copies of segment bitmap. The backup copy increases the reliability of segment bitmap and it can be used for recovering in the case of corruption discovery.
+### **[-S|--segbmap segs_per_chain=value]**:
+The whole segment bitmap is split on fragments. One (default value) or several fragments can be stored into one erase block (or zone). Finally, the whole segment bitmap will be distributed among several segments. The segs_per_chain sub-option provides the way to define the real number of segments to store the whole segment bitmap. However, the number of segments in chain is limited by 8 segments (because this value is limited by number of segment IDs that superblock can store). The requested number can be corrected by mkfs tool during a volume creation.
 ### **[-S|--segbmap fragments_per_peb=value]**:
 The whole segment bitmap is split on fragments and every fragment can be stored into dedicated erase block or zone. However, it is possible to store multiple fragments into one erase block (or zone). The fragments_per_peb sub-option gives the opportunity to define how many fragments should be stored into one erase block. The requested number can be corrected by mkfs tool during a volume creation.
 ### **[-S|--segbmap log_pages=value]**:
