@@ -49,7 +49,7 @@
 * `[-S|--segbmap <suboptions>]  segment bitmap options.`
 * Suboptions:
 1. [has_copy](https://github.com/dubeyko/ssdfs-tools/wiki/mkfs.ssdfs#-s--segbmap-has_copy) - segment bitmap has copy.
-2. `segs_per_chain=value                   number of segments per chain.`
+2. [segs_per_chain=value](https://github.com/dubeyko/ssdfs-tools/wiki/mkfs.ssdfs#-s--segbmap-segs_per_chainvalue) - number of segments per chain.
 3. [fragments_per_peb=value](https://github.com/dubeyko/ssdfs-tools/wiki/mkfs.ssdfs#-s--segbmap-fragments_per_pebvalue) - number of fragments per erase block.
 4. [log_pages=value](https://github.com/dubeyko/ssdfs-tools/wiki/mkfs.ssdfs#-s--segbmap-log_pagesvalue) - number of logical blocks per full log.
 5. [migration_threshold=value](https://github.com/dubeyko/ssdfs-tools/wiki/mkfs.ssdfs#-s--segbmap-migration_thresholdvalue) - max amount of migration erase blocks for segment.
