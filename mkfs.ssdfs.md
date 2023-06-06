@@ -150,4 +150,4 @@ The --migration-threshold option defines the maximal number of erase blocks in u
 The --compression option defines which compression algorithm (zlib, lzo, or none compression) should be used to store the user data.
 ## **Examples**:
 **Create volume on conventional SSD with default configuration parameters:**
-`sudo mkfs.ssdfs /dev/sda1`
+* `sudo mkfs.ssdfs /dev/sda1`
