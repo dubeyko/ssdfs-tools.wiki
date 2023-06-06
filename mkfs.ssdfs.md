@@ -151,3 +151,5 @@ The --compression option defines which compression algorithm (zlib, lzo, or none
 ## **Examples**:
 **Create volume on conventional SSD with default configuration parameters:**
 * `sudo mkfs.ssdfs /dev/sda1`
+**Create volume on ZNS SSD with default configuration parameters:**
+* `sudo mkfs.ssdfs /dev/nvme1n2`
