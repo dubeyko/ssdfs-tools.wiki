@@ -160,3 +160,6 @@ The --compression option defines which compression algorithm (zlib, lzo, or none
 
 **Create volume with 4KB logical block size, 8MB erase block size, 32MB segment size, 4 allocation groups and ssdfs-test label:**
 * `sudo mkfs.ssdfs -p 4KB -e 8MB -s 32MB -D 4 -L ssdfs-test /dev/sda2`
+
+**Create volume with disabled compression for block bitmap, zlib compression for offset translation table, and disabling the erasing whole volume:**
+* `sudo mkfs.ssdfs -B compression=none -O compression=zlib -K /dev/sda2`
