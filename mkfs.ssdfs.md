@@ -154,3 +154,6 @@ The --compression option defines which compression algorithm (zlib, lzo, or none
 
 **Create volume on ZNS SSD with default configuration parameters:**
 * `sudo mkfs.ssdfs /dev/nvme1n2`
+
+**Create volume with 4KB logical block size, 8MB erase block size, 8MB segment size, and ssdfs-test label:**
+* `sudo mkfs.ssdfs -p 4KB -e 8MB -s 8MB -L ssdfs-test /dev/sda2`
