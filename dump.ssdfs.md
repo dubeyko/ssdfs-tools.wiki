@@ -16,6 +16,20 @@
 
 **Erase block options**:
 * `[-p|--peb <suboptions>] erase block dump options`
+* Suboptions:
+1. id=value
+2. peb_count=value
+3. size=value
+4. log_index=value
+5. log_count=value
+6. log_size=value
+7. parse_header
+8. parse_log_footer
+9. parse_block_bitmap
+10. parse_blk2off_table
+11. parse_block_state_area
+12. parse_all
+13. raw_dump
 
 ## **Detailed description**:
 ### [-d|--debug]
