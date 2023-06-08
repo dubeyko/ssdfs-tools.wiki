@@ -6,7 +6,7 @@
 ### **Options**:
 **Service options**:
 * [[-d|--debug]](https://github.com/dubeyko/ssdfs-tools/wiki/dump.ssdfs#-d--debug) - show debug output.
-* [-h|--help] - display help message and exit.
+* [[-h|--help]](https://github.com/dubeyko/ssdfs-tools/wiki/dump.ssdfs#-h--help) - display help message and exit.
 * [-V|--version] - print version and exit.
 
 ## **Detailed description**:
