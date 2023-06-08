@@ -12,6 +12,7 @@
 
 **Volume global options**:
 * [-g|--granularity] - show key volume's details.
+* [-o|--output-folder] - define output folder.
 
 ## **Detailed description**:
 ### [-d|--debug]
