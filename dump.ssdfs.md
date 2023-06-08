@@ -15,7 +15,7 @@
 * [-o|--output-folder] - define output folder.
 
 **Erase block options**:
-* `[-p|--peb <suboptions>] show PEB dump options`
+* `[-p|--peb <suboptions>] erase block dump options`
 
 ## **Detailed description**:
 ### [-d|--debug]
