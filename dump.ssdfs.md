@@ -49,3 +49,5 @@ The --quiet option disables any output from the application. It is useful for sc
 The --granularity option shows the key volume details: (1) logical block size, (2) erase block size, (3) segment size, (3) on-disk layout version, (4) volume size, (5) creation timestamp.
 ### **[-o|--output-folder]**:
 The --output-folder option defines the path to store files with dump of erase blocks. Every log dump of erase block is stored into independent file.
+### **[-p|--peb id=value]**:
+By default, dump tool tries to store the content of all erase blocks that contains metadata and user data (and ignore clean erase blocks). However, big volume can contain a lot of erase blocks. The id sub-option provides the opportunity to select one (or several ones) particular erase block for dumping and analysis. Any SSDFS volume is a contiguous sequence of "physical" erase block of some granularity (for example, 8MB). If SSDFS volume has 8GB in size and erase block size is 8MB, then it contains 1024 erase blocks. The first erase block has 0 identification number and the last erase block has 1023 identification number.
