@@ -45,3 +45,5 @@ The --debug option enables the debug output of the application. Debug output is 
 The --help option gives brief information of correct usage of application's options.
 ### **[-q|--quiet]**:
 The --quiet option disables any output from the application. It is useful for script execution case.
+### **[-g|--granularity]**:
+The --granularity option shows the key volume details: (1) logical block size, (2) erase block size, (3) segment size, (3) on-disk layout version, (4) volume size, (5) creation timestamp.
