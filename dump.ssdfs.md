@@ -17,12 +17,12 @@
 **Erase block options**:
 * `[-p|--peb <suboptions>] erase block dump options`
 * Suboptions:
-1. id=value
-2. peb_count=value
-3. size=value
-4. log_index=value
-5. log_count=value
-6. log_size=value
+1. id=value - define erase block ID (identification number).
+2. peb_count=value - define number of erase blocks for dumping.
+3. size=value - define the size of erase block.
+4. log_index=value - define starting log index in erase block for dumping.
+5. log_count=value - define number of logs in erase block for dumping.
+6. log_size=value - define size of the full log.
 7. parse_header
 8. parse_log_footer
 9. parse_block_bitmap
