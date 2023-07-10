@@ -34,9 +34,9 @@
 **Raw dump options**:
 * `[-r|--raw-dump <suboptions>] raw dump options`
 * Suboptions:
-1. show
-2. offset=value
-3. size=value
+1. show - store raw dump of volume's portion.
+2. offset=value - define the offset in bytes from volume beginning.
+3. size=value - define the size of raw dump in bytes.
 
 ## **Detailed description**:
 ### [-d|--debug]
