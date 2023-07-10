@@ -17,7 +17,7 @@
 **Erase block options**:
 * `[-p|--peb <suboptions>] erase block dump options`
 * Suboptions:
-1. id=value - define erase block ID (identification number).
+1. [id=value](https://github.com/dubeyko/ssdfs-tools/wiki/dump.ssdfs#-p--peb-idvalue) - define erase block ID (identification number).
 2. peb_count=value - define number of erase blocks for dumping.
 3. size=value - define the size of erase block.
 4. log_index=value - define starting log index in erase block for dumping.
