@@ -11,7 +11,7 @@
 * [-V|--version] - print version and exit.
 
 **Volume global options**:
-* [-g|--granularity] - show key volume's details.
+* [[-g|--granularity]](https://github.com/dubeyko/ssdfs-tools/wiki/dump.ssdfs#-g--granularity) - show key volume's details.
 * [-o|--output-folder] - define output folder.
 
 **Erase block options**:
