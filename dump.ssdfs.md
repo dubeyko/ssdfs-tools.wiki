@@ -47,3 +47,5 @@ The --help option gives brief information of correct usage of application's opti
 The --quiet option disables any output from the application. It is useful for script execution case.
 ### **[-g|--granularity]**:
 The --granularity option shows the key volume details: (1) logical block size, (2) erase block size, (3) segment size, (3) on-disk layout version, (4) volume size, (5) creation timestamp.
+### **[-o|--output-folder]**:
+The --output-folder option defines the path to store files with dump of erase blocks. Every log dump of erase block is stored into independent file.
