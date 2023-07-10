@@ -12,7 +12,7 @@
 
 **Volume global options**:
 * [[-g|--granularity]](https://github.com/dubeyko/ssdfs-tools/wiki/dump.ssdfs#-g--granularity) - show key volume's details.
-* [-o|--output-folder] - define output folder.
+* [[-o|--output-folder]](https://github.com/dubeyko/ssdfs-tools/wiki/dump.ssdfs#-o--output-folder) - define output folder.
 
 **Erase block options**:
 * `[-p|--peb <suboptions>] erase block dump options`
