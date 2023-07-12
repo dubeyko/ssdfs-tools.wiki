@@ -57,3 +57,5 @@ The id sub-option defines a starting erase block for dumping and peb_count sub-o
 If SSDFS volume is heavily corrupted, then tool can be not capable to find a valid log's header. As a result, tool cannot identify the erase block size. This granularity value is essential for dumping. It needs to provide the erase block size for such case. The size sub-option defines the size of erase block in bytes.
 ### **[-p|--peb log_index=value]**:
 Every erase block contains a sequence of logs. Big erase block could contain thousands of logs. The log_index sub-option defines the starting log of erase block for dumping.
+### **[-p|--peb log_count=value]**:
+The log_count sub-option defines the number of logs in erase block for dumping. If log_index sub-option is not defined, then tool starts to dump from the first log in an erase block.
