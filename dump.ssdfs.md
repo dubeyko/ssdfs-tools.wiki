@@ -59,3 +59,5 @@ If SSDFS volume is heavily corrupted, then tool can be not capable to find a val
 Every erase block contains a sequence of logs. Big erase block could contain thousands of logs. The log_index sub-option defines the starting log of erase block for dumping.
 ### **[-p|--peb log_count=value]**:
 The log_count sub-option defines the number of logs in erase block for dumping. If log_index sub-option is not defined, then tool starts to dump from the first log in an erase block.
+### **[-p|--peb log_size=value]**:
+Potentially, a particular erase block or log could be corrupted. It means that tool could be not capable to extract the full log size value from the log's header. The log_size sub-option provides the opportunity to define the size of full erase block. However, different types of erase block can use various values of full log size.
