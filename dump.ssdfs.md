@@ -20,7 +20,7 @@
 1. [id=value](https://github.com/dubeyko/ssdfs-tools/wiki/dump.ssdfs#-p--peb-idvalue) - define erase block ID (identification number).
 2. [peb_count](https://github.com/dubeyko/ssdfs-tools/wiki/dump.ssdfs#-p--peb-peb_countvalue) - define number of erase blocks for dumping.
 3. [size=value](https://github.com/dubeyko/ssdfs-tools/wiki/dump.ssdfs#-p--peb-sizevalue) - define the size of erase block.
-4. log_index=value - define starting log index in erase block for dumping.
+4. [log_index=value](https://github.com/dubeyko/ssdfs-tools/wiki/dump.ssdfs#-p--peb-log_indexvalue) - define starting log index in erase block for dumping.
 5. log_count=value - define number of logs in erase block for dumping.
 6. log_size=value - define size of the full log.
 7. parse_header - request the parsing of every log's header.
