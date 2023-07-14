@@ -74,4 +74,6 @@ The parse_block_state_area sub option requests to parse a table of block states.
 ### **[-p|--peb parse_all]**:
 The parse_all sub-option requests to parse all metadata structures of a log (header, footer, block bitmap, offset translation table, block state table).
 ### **[-p|--peb raw_dump]**:
-The raw_dump sub-option requests to add into the dump a raw byte stream for every parsed metadata structure. 
+The raw_dump sub-option requests to add into the dump a raw byte stream for every parsed metadata structure.
+### **[-r|--raw-dump show]**:
+The show sub-option request to extract a raw byte stream of SSDFS volume's portion. 
