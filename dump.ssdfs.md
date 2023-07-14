@@ -67,3 +67,5 @@ The parse_header sub-option requests to parse the segment header's and partial l
 The parse_log_footer sub-option requests to parse the log footer's metadata structure of every full log. However, it needs to take into account that partial log hasn't footer.
 ### **[-p|--peb parse_block_bitmap]**:
 The parse_block_bitmap sub-option requests to parse a block bitmap. The block bitmap contains information about state of logical blocks in an erase block (free, used, invalidated).
+### **[-p|--peb parse_blk2off_table]**:
+The parse_blk2off_table sub-option requests to parse an offset translation table. The offset translation table contains metadata information that provides the mechanism to convert a logical block number into the byte offset into a particular log.
