@@ -28,8 +28,8 @@
 9. [parse_block_bitmap](https://github.com/dubeyko/ssdfs-tools/wiki/dump.ssdfs#-p--peb-parse_block_bitmap) - request the parsing of every log's block bitmap.
 10. [parse_blk2off_table](https://github.com/dubeyko/ssdfs-tools/wiki/dump.ssdfs#-p--peb-parse_blk2off_table) - request the parsing of every log's offset translation table.
 11. [parse_block_state_area](https://github.com/dubeyko/ssdfs-tools/wiki/dump.ssdfs#-p--peb-parse_block_state_area) - request the parsing of every log's block state area.
-12. parse_all - request the parsing of all metadata structures of every log.
-13. raw_dump - request dumping of raw byte stream for metadata structure.
+12. [parse_all](https://github.com/dubeyko/ssdfs-tools/wiki/dump.ssdfs#-p--peb-parse_all) - request the parsing of all metadata structures of every log.
+13. [raw_dump](https://github.com/dubeyko/ssdfs-tools/wiki/dump.ssdfs#-p--peb-raw_dump) - request dumping of raw byte stream for metadata structure.
 
 **Raw dump options**:
 * `[-r|--raw-dump <suboptions>] raw dump options`
