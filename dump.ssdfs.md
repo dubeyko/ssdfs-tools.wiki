@@ -79,3 +79,5 @@ The raw_dump sub-option requests to add into the dump a raw byte stream for ever
 The show sub-option request to extract a raw byte stream of SSDFS volume's portion.
 ### **[-r|--raw-dump offset=value]**:
 The offset sub-option defines the byte offset from volume beginning for extracting the raw dump.
+### **[-r|--raw-dump size=value]**:
+The size sub-option defines the size in bytes of extracting raw dump.
