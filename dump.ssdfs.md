@@ -69,3 +69,5 @@ The parse_log_footer sub-option requests to parse the log footer's metadata stru
 The parse_block_bitmap sub-option requests to parse a block bitmap. The block bitmap contains information about state of logical blocks in an erase block (free, used, invalidated).
 ### **[-p|--peb parse_blk2off_table]**:
 The parse_blk2off_table sub-option requests to parse an offset translation table. The offset translation table contains metadata information that provides the mechanism to convert a logical block number into the byte offset into a particular log.
+### **[-p|--peb parse_block_state_area]**:
+The parse_block_state_area sub option requests to parse a table of block states. This table contains a sequence of metadata structures (block state) that describe the way to extract the actual state of logical block (for example, delta-encoding logic is using this metadata structure).
