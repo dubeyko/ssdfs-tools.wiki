@@ -23,9 +23,9 @@
 4. [log_index=value](https://github.com/dubeyko/ssdfs-tools/wiki/dump.ssdfs#-p--peb-log_indexvalue) - define starting log index in erase block for dumping.
 5. [log_count=value](https://github.com/dubeyko/ssdfs-tools/wiki/dump.ssdfs#-p--peb-log_countvalue) - define number of logs in erase block for dumping.
 6. [log_size=value](https://github.com/dubeyko/ssdfs-tools/wiki/dump.ssdfs#-p--peb-log_sizevalue) - define size of the full log.
-7. parse_header - request the parsing of every log's header.
-8. parse_log_footer - request the parsing of every log's footer.
-9. parse_block_bitmap - request the parsing of every log's block bitmap.
+7. [parse_header](https://github.com/dubeyko/ssdfs-tools/wiki/dump.ssdfs#-p--peb-parse_header) - request the parsing of every log's header.
+8. [parse_log_footer](https://github.com/dubeyko/ssdfs-tools/wiki/dump.ssdfs#-p--peb-parse_log_footer) - request the parsing of every log's footer.
+9. [parse_block_bitmap](https://github.com/dubeyko/ssdfs-tools/wiki/dump.ssdfs#-p--peb-parse_block_bitmap) - request the parsing of every log's block bitmap.
 10. parse_blk2off_table - request the parsing of every log's offset translation table.
 11. parse_block_state_area - request the parsing of every log's block state area.
 12. parse_all - request the parsing of all metadata structures of every log.
