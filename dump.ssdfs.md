@@ -61,3 +61,7 @@ Every erase block contains a sequence of logs. Big erase block could contain tho
 The log_count sub-option defines the number of logs in erase block for dumping. If log_index sub-option is not defined, then tool starts to dump from the first log in an erase block.
 ### **[-p|--peb log_size=value]**:
 Potentially, a particular erase block or log could be corrupted. It means that tool could be not capable to extract the full log size value from the log's header. The log_size sub-option provides the opportunity to define the size of full erase block. However, different types of erase block can use various values of full log size.
+### **[-p|--peb parse_header]**:
+The parse_header sub-option requests to parse the segment header's and partial log header's metadata structure for every log during dumping.
+### **[-p|--peb parse_log_footer]**:
+The parse_log_footer sub-option requests to parse the log footer's metadata structure of every full log. However, it needs to take into account that partial log hasn't footer.
