@@ -76,4 +76,6 @@ The parse_all sub-option requests to parse all metadata structures of a log (hea
 ### **[-p|--peb raw_dump]**:
 The raw_dump sub-option requests to add into the dump a raw byte stream for every parsed metadata structure.
 ### **[-r|--raw-dump show]**:
-The show sub-option request to extract a raw byte stream of SSDFS volume's portion. 
+The show sub-option request to extract a raw byte stream of SSDFS volume's portion.
+### **[-r|--raw-dump offset=value]**:
+The offset sub-option defines the byte offset from volume beginning for extracting the raw dump.
