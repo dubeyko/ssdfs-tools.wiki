@@ -71,3 +71,7 @@ The parse_block_bitmap sub-option requests to parse a block bitmap. The block bi
 The parse_blk2off_table sub-option requests to parse an offset translation table. The offset translation table contains metadata information that provides the mechanism to convert a logical block number into the byte offset of a particular log.
 ### **[-p|--peb parse_block_state_area]**:
 The parse_block_state_area sub option requests to parse a table of block states. This table contains a sequence of metadata structures (block state) that describe the way to extract the actual state of logical block (for example, delta-encoding logic is using this metadata structure).
+### **[-p|--peb parse_all]**:
+The parse_all sub-option requests to parse all metadata structures of a log (header, footer, block bitmap, offset translation table, block state table).
+### **[-p|--peb raw_dump]**:
+The raw_dump sub-option requests to add into the dump a raw byte stream for every parsed metadata structure. 
