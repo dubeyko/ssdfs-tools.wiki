@@ -84,3 +84,4 @@ The size sub-option defines the size in bytes of extracting raw dump.
 ## **Examples**:
 **Show volume details:**
 * `sudo dump.ssdfs /dev/sda2`
+* `sudo dump.ssdfs -g /dev/sda2`
