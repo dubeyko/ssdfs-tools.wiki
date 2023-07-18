@@ -103,3 +103,6 @@ The size sub-option defines the size in bytes of extracting raw dump.
 
 **Parse erase block with 101 identification number, dump all metadata structures, and add raw dump:**
 * `sudo dump.ssdfs -o ./DUMP/ -p id=101,peb_count=1,parse_all,raw_dump /dev/sda2`
+
+**Show raw content:**
+* `sudo dump.ssdfs -r show,offset=131072,size=4096 /dev/sda2`
