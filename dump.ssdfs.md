@@ -100,3 +100,6 @@ The size sub-option defines the size in bytes of extracting raw dump.
 
 **Parse all erase blocks and dump header, block bitmap, and add raw dump:**
 * `sudo dump.ssdfs -o ./DUMP/ -p parse_header,parse_block_bitmap,raw_dump /dev/sda2`
+
+**Parse erase block with 101 identification number, dump all metadata structures, and add raw dump:**
+* `sudo dump.ssdfs -o ./DUMP/ -p id=101,peb_count=1,parse_all,raw_dump /dev/sda2`
