@@ -82,3 +82,5 @@ The offset sub-option defines the byte offset from volume beginning for extracti
 ### **[-r|--raw-dump size=value]**:
 The size sub-option defines the size in bytes of extracting raw dump.
 ## **Examples**:
+**Show volume details:**
+* `sudo dump.ssdfs /dev/sda2`
