@@ -85,3 +85,5 @@ The size sub-option defines the size in bytes of extracting raw dump.
 **Show volume details:**
 * `sudo dump.ssdfs /dev/sda2`
 * `sudo dump.ssdfs -g /dev/sda2`
+**Parse all erase blocks and dump in current folder:**
+* `sudo dump.ssdfs -o ./ -p parse_all /dev/sda2`
