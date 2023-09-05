@@ -11,7 +11,7 @@
 * [-V|--version] - print version and exit.
 
 **Main options**:
-* [[-j|--threads]] - define number of threads.
+* [-j|--threads] - define number of threads.
 
 **Timestamp options**:
 * `[-t|--timestamp <suboptions>] define timestamp of files state`
